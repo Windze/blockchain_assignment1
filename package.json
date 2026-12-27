@@ -1,10 +1,14 @@
 {
-  "name": "blockchain-assignment-1",
-  "version": "1.0.0",
+  "name": "blockchain-assignments",
+  "version": "2.0.0",
   "private": true,
   "scripts": {
-    "start": "node src/main.js",
-    "test": "node --test tests/sha256.test.js tests/merkle.test.js tests/blockchain.test.js",
-    "avalanche": "node scripts/avalanche.js"
+    "start": "node src/posMain.js",
+    "start:a1": "node src/main.js",
+    "test": "node --test tests/sha256.test.js tests/merkle.test.js tests/blockchain.test.js tests/rsa.test.js tests/signature.test.js tests/transactions.test.js tests/pos.test.js",
+    "avalanche": "node scripts/avalanche.js",
+    "demo:signature": "node scripts/signatureDemo.js",
+    "demo:experiment": "node scripts/posExperiment.js",
+    "demo:attacks": "node scripts/attacksDemo.js"
   }
 }
